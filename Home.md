@@ -10,3 +10,5 @@ W każdej chwili, jeśli jesteś zadowolony z wygenerowanego firmware możesz po
 ![](https://raw.githubusercontent.com/Goral64/gui-generic-builder-online/main/gui-generic-builder-online.png)
 
 *UWAGA!* Widoczne powyżej opcje mogą ulec zmianie w kolejnych wersjach. Uzależnione to jest głównie rozwojem projektu GUI Generic.
+
+Najechanie kursorem na nazwę opcji wyświetli jej krótki opis.
