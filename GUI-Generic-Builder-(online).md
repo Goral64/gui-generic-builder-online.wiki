@@ -2,3 +2,5 @@ Tutaj znajdziesz zebrane w jednym miejscu informacje o Builderze online dla GUI 
 Link do Buildera https://gui-generic-builder.supla.io/
 
 ![](https://raw.githubusercontent.com/Goral64/gui-generic-builder-online/main/gui-generic-builder-online.png)
+
+Widoczne powyżej opcje mogą ulec zmianie w kolejnych wersjach. Uzależnione to jest głównie rozwojem projektu GUI Generic.
