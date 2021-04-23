@@ -12,6 +12,8 @@ UWAGA! Jeśli nie wiesz jaki masz ESP to lepiej wybierz ESP8285 aby nie zablokow
 
 Po wybraniu płytki sprawdzamy czy mamy dostępny wybór innej wielkości pamięci flash i ewentualnie dostosowujemy tę wielkość do naszych potrzeb.
 
+![](https://raw.githubusercontent.com/Goral64/gui-generic-builder-online/main/gui-generic-builder-online_flash.png)
+
 UWAGA! Zalecane jest kompilowanie firmware dla wielkości 1MB i używanie Uploadera dwuetapowego. Wtedy nei musimy pamiętać, w którym urządzeniu wgraliśmy jaką wielkość pamięci, co może mieć wpływ na zapisaną w module aktualną konfigurację.
 
 Jeśli wybraliśmy predefiniowaną płytkę i nie potrzebujemy dodatkowych funkcjonalności możemy kliknąć na przycisk Generuj.
