@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/Goral64/gui-generic-builder-online/main/gui-generic-builder-online_settings.png)
