@@ -12,7 +12,7 @@ Klikając na link **Uploader dwuetapowy** ściągniesz firmware, który pozwoli 
 
 W każdej chwili, jeśli jesteś zadowolony z wygenerowanego firmware możesz poprzez darowiznę postawić twórcom GUI Generic i Buildera po kawie lub coś mocniejszego, aby podziękować im za kawał dobrej roboty i zachęcić do dalszego rozwoju.
 
-![](https://raw.githubusercontent.com/Goral64/gui-generic-builder-online/main/gui-generic-builder-online.png)
+![](https://raw.githubusercontent.com/Goral64/gui-generic-builder-online/main/img/gui-generic-builder-online.png)
 
 *UWAGA!* Widoczne powyżej opcje mogą ulec zmianie w kolejnych wersjach. Uzależnione to jest głównie rozwojem projektu GUI Generic.
 
