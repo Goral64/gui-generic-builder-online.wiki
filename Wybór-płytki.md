@@ -1,6 +1,6 @@
 Pierwszym krokiem jest wybranie płytki, dla której chcemy wykonać firmware. Następnie wybór pamięci flash o ile dana płytka oferuje różne wielkości pamięci. Możemy też wybrać częstotliwość procesora dla jakiej wykonamy kompilację. Domyślnie ustawione jest 160MHz, które jest zalecane. Jeśli wyłączymy tę opcję, częstotliwość docelowa kompilacji wyniesie 80MHz.
 
-![](https://raw.githubusercontent.com/Goral64/gui-generic-builder-online/main/gui-generic-builder-online_settings.png)
+![](https://raw.githubusercontent.com/Goral64/gui-generic-builder-online/main/img/gui-generic-builder-online_settings.png)
 
 Po rozwinięciu listy dostępnych płytek zobaczymy dwie płytki uniwersalne pod ESP8266 i ESP8285. Jeśli używamy modułu własnej roboty w oparciu o ESP8266/8285 lub gotowych płytek rozwojowych będzie to właściwy wybór. Bedziemy mogli ustawić sobie dowolną konfiogurację odpowiadającą potrzebom naszego modułu. Którąś z tych płytek wybieramy także, jeśli naszgo gotowegoe urządzenia nie ma na liście płytek predefiniowanych.
 
@@ -8,11 +8,11 @@ Jeśli znajdziemy na liscie płytkę predefiniowaną dla naszego urządzenia, wt
 
 UWAGA! Jeśli nie wiesz jaki masz ESP to lepiej wybierz ESP8285 aby nie zablokować sobie dodatkowych GPIO.
 
-![](https://raw.githubusercontent.com/Goral64/gui-generic-builder-online/main/gui-generic-builder-online_boards.png)
+![](https://raw.githubusercontent.com/Goral64/gui-generic-builder-online/main/img/gui-generic-builder-online_boards.png)
 
 Po wybraniu płytki sprawdzamy czy mamy dostępny wybór innej wielkości pamięci flash i ewentualnie dostosowujemy tę wielkość do naszych potrzeb.
 
-![](https://raw.githubusercontent.com/Goral64/gui-generic-builder-online/main/gui-generic-builder-online_flash.png)
+![](https://raw.githubusercontent.com/Goral64/gui-generic-builder-online/main/img/gui-generic-builder-online_flash.png)
 
 UWAGA! Zalecane jest kompilowanie firmware dla wielkości 1MB i używanie Uploadera dwuetapowego. Wtedy nei musimy pamiętać, w którym urządzeniu wgraliśmy jaką wielkość pamięci, co może mieć wpływ na zapisaną w module aktualną konfigurację.
 
