@@ -7,5 +7,4 @@
 * I2C
 * SPI
 * Inne
-5. Generowanie
-6. Pobranie
+5. [Generowanie](https://github.com/Goral64/gui-generic-builder-online/wiki/Generowanie)
