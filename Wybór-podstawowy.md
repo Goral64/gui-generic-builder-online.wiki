@@ -1,6 +1,6 @@
 UWAGA! Zaleca się pozostawienie domyślnego ustawienia opcji podstawowych.
 
-![](https://raw.githubusercontent.com/Goral64/gui-generic-builder-online/main/gui-generic-builder-online_basic.png)
+![](https://raw.githubusercontent.com/Goral64/gui-generic-builder-online/main/img/gui-generic-builder-online_basic.png)
 
 * Konfiguracja (LED, Config)
 
