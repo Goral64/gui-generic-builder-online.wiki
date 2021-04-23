@@ -1,4 +1,4 @@
-1. [Wstęp](https://github.com/Goral64/gui-generic-builder-online/wiki/GUI-Generic-Builder-(online))
+1. [Wstęp](https://github.com/Goral64/gui-generic-builder-online/wiki)
 2. Wybór płytki
 3. Wybór podstawowy
 4. Wybór opcji
