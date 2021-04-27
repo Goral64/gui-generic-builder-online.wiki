@@ -12,8 +12,8 @@ Opcja umożliwia aktualizację oprogramowania płytki poprzez stronę WWW w tryb
 
 * Dostępne GUI podczas pracy modułu
 
-Jeśli chcemy mieć dostęp do GUI tylko w trybie konfiguracji możemy te opcję wyłączyć. Jeśli pozostawimy włączoną, będziemy mieli dostęp do GUI wpisując w przeglądarkeadres IP przydzielony modułowi przez naszą sieć WiFi.
+Jeśli chcemy mieć dostęp do GUI tylko w trybie konfiguracji możemy tę opcję wyłączyć. Jeśli pozostawimy włączoną, będziemy mieli dostęp do GUI wpisując w przeglądarkę adres IP przydzielony modułowi przez naszą sieć WiFi.
 
 * Szyfrowane połączenie z serwerem (SSL)
 
-Jeśli włączymy tę opcję, nasz moduł będzie się łączył z serwerem Supli połączeniem szyfrowanym. Jeśli po właczeniu tej opcji nasz moduł będzie niestabilny i będzie pokazywał w GUI mało dostępnej pamięci (poniżej 10kB) należy wyłączyć tę opcję lub zrezygnować z innych, aby zapewnić ilość dostępnej pamięci umożliwiającą stabilną pracę modułu.
+Jeśli włączymy tę opcję, nasz moduł będzie się łączył z serwerem Supli połączeniem szyfrowanym. Jeśli po włączeniu tej opcji nasz moduł będzie niestabilny i będzie pokazywał w GUI mało dostępnej pamięci (poniżej 10kB) należy wyłączyć tę opcję lub zrezygnować z innych, aby zapewnić odpowiednią ilość dostępnej pamięci umożliwiającą stabilną pracę modułu.
