@@ -19,5 +19,6 @@ A także dodatkowe informacje o wygenerowanym pliku bin a także zawierające li
 Niestety, może się zdażyć, że podczas kompilacji GUI Generic pojawi się jakiś błąd, wtedy pojawi się okno z informacją o błędzie.
 Taki błąd można zgłosić na forum Supla.org wklejając jego zawartość do posta. Po poprawieniu błędu będzie można wygenerować ponownie firmware.
 
-Może się też zdarzyć, ża z jakichś powodów generowanie firmware może sie przeciągnąć powyżej 3 minut i nie pojawi się okno do pobrania pliku bin. W takim wypadku należy ponowić generowanie z tymi samymi ustawieniami.
+![](https://github.com/Goral64/gui-generic-builder-online/blob/main/img/gui-generic-builder-online_error.png)
 
+Może się też zdarzyć, ża z jakichś powodów generowanie firmware może sie przeciągnąć powyżej 3 minut i nie pojawi się okno do pobrania pliku bin. W takim wypadku należy ponowić generowanie z tymi samymi ustawieniami.
